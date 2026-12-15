@@ -6,7 +6,7 @@ This repo teaches AI coding agents (Cursor, Claude Code, Aider, Codex, Windsurf,
 - Method: `POST`
 - URL: `https://roxyapi.com/api/v2/chinese-astrology/calendar/lunar-date`
 - Auth: `X-API-Key` header
-- Domain: `chinese-astrology` (one of 14+ in the RoxyAPI catalog)
+- Domain: `chinese-astrology` (one of 18+ in the RoxyAPI catalog)
 - Operation ID: `calculateLunarDate` matches the SDK method name in camelCase
 - MCP tool: `post_chinese_astrology_calendar_lunar_date` on `https://roxyapi.com/mcp/chinese-astrology`
 

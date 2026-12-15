@@ -2,17 +2,17 @@
 
 # Chinese Lunar Calendar API
 
-> Chinese lunar calendar API and lunar date converter that runs both ways. Send a Gregorian date to get the lunisolar date, or send a lunar year, month and day to get the Gregorian date back. Leap months are returned explicitly, the 24 solar terms come back as exact instants, and the calendar is evaluated at a fixed reference meridian so a lunar date is the same worldwide. One key covers 18+ spiritual domains. MCP-first.
+> Chinese lunar calendar API and lunar date converter that runs both ways. Send a Gregorian date to get the lunisolar date, or send a lunar year, month and day to get the Gregorian date back. Leap months are returned explicitly, the 24 solar terms come back as exact instants, and the calendar is evaluated at a fixed reference meridian so a lunar date is the same worldwide. 18+ insight domains on one key, with Remote MCP. A free daily allowance, no account needed; plans from $39 a month for every domain.
 
 [![Get API Key](https://img.shields.io/badge/Get_API_Key-RoxyAPI-14b8a6?style=for-the-badge&logo=key&logoColor=white)](https://roxyapi.com/pricing)
 [![Try Live](https://img.shields.io/badge/Try_API_Live-Free_in_browser-22c55e?style=for-the-badge&logo=swagger&logoColor=white)](https://roxyapi.com/api-reference)
-[![Languages](https://img.shields.io/badge/Languages-9_locales_plus_English-f59e0b?style=for-the-badge&logo=googletranslate&logoColor=white)](https://roxyapi.com/api-reference)
+[![Languages](https://img.shields.io/badge/Languages-10+_languages-f59e0b?style=for-the-badge&logo=googletranslate&logoColor=white)](https://roxyapi.com/api-reference)
 [![MCP Server](https://img.shields.io/badge/MCP_Server-Streamable_HTTP-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white)](https://roxyapi.com/docs/mcp)
-[![SDK](https://img.shields.io/badge/SDK-TypeScript_+_Python_+_PHP_+_C%23_+_Go_+_WordPress-3b82f6?style=for-the-badge&logo=npm&logoColor=white)](https://roxyapi.com/docs/sdk)
+[![SDK](https://img.shields.io/badge/SDK-TypeScript_+_Python_+_PHP_+_C%23_+_Go_+_Rust_+_Dart_+_WordPress-3b82f6?style=for-the-badge&logo=npm&logoColor=white)](https://roxyapi.com/docs/sdk)
 
 ## What is Chinese Lunar Calendar API
 
-The Chinese calendar is lunisolar: months follow the moon, the year is kept in step with the sun by inserting a thirteenth month when it drifts. This repo ships working TypeScript, JavaScript, and Python samples against the RoxyAPI lunar date endpoint, which is a lunar date converter in both directions through one call. Pass `date` to go Gregorian to lunar. Pass `lunarYear`, `lunarMonth` and `lunarDay` to go lunar to Gregorian. Either way the response reports the length of the lunar month, whether the date sits in a leap month, which month the year doubles if any, and the reference meridian the lunisolar calendar was evaluated at. A companion endpoint returns the 24 solar terms of a solar year as exact astronomical instants. One subscription unlocks 18+ spiritual domains: Western astrology, Vedic astrology, Forecast, Human Design, Chinese astrology, Feng Shui, Mesoamerican astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dreams, angel numbers, and location.
+The Chinese calendar is lunisolar: months follow the moon, the year is kept in step with the sun by inserting a thirteenth month when it drifts. This repo ships working TypeScript, JavaScript, and Python samples against the RoxyAPI lunar date endpoint, which is a lunar date converter in both directions through one call. Pass `date` to go Gregorian to lunar. Pass `lunarYear`, `lunarMonth` and `lunarDay` to go lunar to Gregorian. Either way the response reports the length of the lunar month, whether the date sits in a leap month, which month the year doubles if any, and the reference meridian the lunisolar calendar was evaluated at. A companion endpoint returns the 24 solar terms of a solar year as exact astronomical instants. One subscription unlocks 18+ insight domains: Western astrology, Vedic astrology, Forecast, Human Design, Chinese astrology, Feng Shui, Mesoamerican astrology, Vastu, numerology, Kabbalah, tarot, biorhythm, Ayurveda, I Ching, crystals, dreams, angel numbers, and location.
 
 ## Why call an API for a lunar date converter
 
@@ -30,17 +30,16 @@ A lunisolar date reads like arithmetic until the edge cases arrive. Four propert
 
 | Property | Value |
 |----------|-------|
-| Coverage | 18+ spiritual domains in one subscription |
+| Coverage | 18+ insight domains in one subscription |
 | Directions | Gregorian to lunar and lunar to Gregorian, one endpoint |
 | Leap months | Addressed explicitly through `isLeapMonth`, reported through `leapMonthOfYear` |
 | Reference frame | Fixed UTC+8 meridian, published on every response as `referenceOffset` |
 | Range | Years 1900 to 2100 |
-| Languages | Nine locales alongside English, including Simplified and Traditional Chinese |
+| Languages | 10+ languages, including Simplified and Traditional Chinese |
 | MCP server | `https://roxyapi.com/mcp/chinese-astrology` (Streamable HTTP, no local setup) |
-| SDKs | TypeScript on npm `@roxyapi/sdk`, Python on PyPI `roxy-sdk`, PHP on Packagist `roxyapi/sdk`, C# on NuGet `RoxyApi.Sdk`, Go `github.com/RoxyAPI/sdk-go`, WordPress plugin `roxyapi` |
+| SDKs | TypeScript on npm `@roxyapi/sdk`, Python on PyPI `roxy-sdk`, PHP on Packagist `roxyapi/sdk`, C# on NuGet `RoxyApi.Sdk`, Go `github.com/RoxyAPI/sdk-go`, Rust on crates.io `roxyapi`, Dart on pub.dev `roxyapi`, WordPress plugin `roxyapi` |
 | Pricing | One key, flat per call, from $39/mo |
 | Licensing | Personal and commercial use, including closed source apps. No AGPL or GPL entanglement. [Full terms](https://roxyapi.com/policy/license) |
-| Last verified | 2026-Q3 |
 
 ## Quick start
 
